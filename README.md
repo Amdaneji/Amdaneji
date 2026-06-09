@@ -3,7 +3,7 @@
 Full-stack developer passionate about building mobile apps and web solutions with modern JavaScript.
 
 ### About Me
-- 🎓 SE Student + Self-taught developer (YouTube, KAD ICT HUB)
+- 🎓 SE Student + Self-taught developer (Hands-on, KAD ICT HUB)
 - 📱 Currently building a **Finance Application** 
 - 🚀 Specializing in **React Native** & full-stack JavaScript
 - 🇳🇬 Based in Nigeria
